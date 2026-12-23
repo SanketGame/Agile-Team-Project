@@ -14,6 +14,3 @@ collaboration and version control.
 - main: stable code
 - feature branches: individual features
 
-
-
-rohit yedi gand
