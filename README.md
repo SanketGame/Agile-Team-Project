@@ -15,5 +15,3 @@ collaboration and version control.
 - feature branches: individual features
 
 
-
-Rohit Yedi gand
